@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing:border-box;
+}
+
+.brand-logos{
+    width:2rem;
+}
+
+.navbarr{
+    background:#0e69d1;
+    padding:20px 5%;
+    color:#fff;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.brand-titles{
+    font-weight:bold;
+}
+
+.link{
+    display:flex;
+    gap:25px;
+}
+
+.link a{
+    color:#ffffff;
+    text-decoration:none;
+    font-size:1rem;
+    transition:color 0.3s ease;
+}
+
+.link a:hover{
+    color:aqua;
+}
+
+.heroo{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/SCHOOL.png');
+    height:70vh;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    margin-top:80px;
+}
+
+.hero-content{
+    color:#ffffff;
+}
+
+.hero-content h1{
+    font-weight:bold;
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    margin-bottom:25px;
+}
+
+.hero-btn{
+    background:#3498db;
+    color:white;
+    padding:12px 30px;
+    border:0;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:all 0.3s ease;
+}
+
+.hero-btn:hover{
+    background:#1b85cc;
+    transform:translateY(-2px);
+}
+
+.info-columns{
+    display:flex;
+    justify-content:space-evenly;
+    gap:30px;
+    padding:60px 5%;
+}
+
+.columns{
+    border:1px solid #0e0101;
+    padding:30px;
+    box-shadow:0 4px 6px rgba(0,0,0,0.3);
+    border-radius:10px;
+    width:500px;
+    text-align:center;
+    transition:transform 0.3s ease;
+}
+
+.columns:hover{
+    transform:scale(1.05);
+}
+
+.columns h3{
+    margin-bottom:15px;
+}
+
+.footer{
+    background-color:#2c3e50;
+    color:#fff;
+    text-align:center;
+    padding:20px 5%;
+}
